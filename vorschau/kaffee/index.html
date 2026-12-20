@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auf einen Kaffee mit Georg Mahr</title>
+<meta name="description" content="Jeden Donnerstag um 14 Uhr: 45 Minuten Gespräch über Community, Plattformen und Medien im Café Exchange in Wien. Der Kaffee geht auf mich.">
+<link rel="canonical" href="https://georgmahr.at/kaffee/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<meta property="og:site_name" content="Georg Mahr">
+<meta property="og:title" content="Auf einen Kaffee mit Georg Mahr">
+<meta property="og:description" content="Jeden Donnerstag um 14 Uhr: 45 Minuten Gespräch über Community, Plattformen und Medien im Café Exchange in Wien. Der Kaffee geht auf mich.">
+<meta property="og:url" content="https://georgmahr.at/kaffee/">
+<meta property="og:image" content="https://georgmahr.at/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Georg Mahr: Medien. Plattformen. Community.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-tight-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+<header class="site-header">
+<a class="home" href="/vorschau/">Georg Mahr</a>
+<nav aria-label="Seitennavigation">
+<a href="#termin">Termin</a>
+<a href="#english" lang="en">English</a>
+</nav>
+</header>
+
+<main id="inhalt">
+<section class="k-hero" style="padding:64px 0 0">
+<h1><span>Auf einen</span> <span class="k2">Kaffee.</span></h1>
+<p class="lead">Jede Woche halte ich 45 Minuten frei für ein offenes Gespräch über Community, Plattformen und Medien. Ohne Agenda, ohne Pitch-Deck. Einfach reden.</p>
+<div class="facts">
+<div><h2 class="label">Wann</h2><p class="big">Donnerstag<br>14:00 Uhr</p><p class="muted">45 Minuten</p></div>
+<div><h2 class="label">Wo</h2><p class="big">Café<br>Exchange</p><p class="muted">Georg-Coch-Platz 2, 1010 Wien<br>in der Postsparkasse</p></div>
+<div><h2 class="label">Sprache</h2><p class="big">Deutsch<br><span lang="en">&amp; English</span></p><p class="muted">Der Kaffee geht auf mich.</p></div>
+</div>
+</section>
+
+<section class="row">
+<h2>Worüber?</h2>
+<div class="body">
+<p>Über alles rund um Communities, Plattformen und Medien: wie Menschen online miteinander reden, wie man Beteiligung gestaltet, was KI mit Reichweite und Vertrauen macht. Oder woran du gerade selbst knobelst.</p>
+<p class="muted">Worüber ich hier nicht rede: Interna, einzelne Fälle oder Spezifisches zu Kolleg:innen meines Arbeitgebers. Dafür gibt es die offiziellen Kanäle.</p>
+</div>
+</section>
+
+<section class="row">
+<h2>So läuft’s</h2>
+<div class="body">
+<ol class="steps">
+<li><span>Du wählst einen freien Donnerstag und schreibst in zwei, drei Sätzen, worüber du reden möchtest.</span></li>
+<li><span>Du bekommst sofort eine Bestätigung: Der Slot ist für dich reserviert.</span></li>
+<li><span>Ich lese deine Anfrage und melde mich nur, falls es nicht passt. Sonst sehen wir uns im Exchange.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="row" id="termin" style="border-bottom:8px solid var(--ink)">
+<h2>Termin wählen</h2>
+<div class="body" id="cal-slot">
+<p><button class="btn btn-lg" type="button" id="cal-load">Kalender anzeigen</button></p>
+<p class="muted small">Erst mit dem Klick wird der Buchungskalender von Cal.com (USA) geladen. Deine Angaben nutze ich nur für unser Treffen. <a href="https://cal.com/georgmahr/kaffee">Direkt bei Cal.com buchen</a></p>
+</div>
+</section>
+
+<section class="row" id="english" lang="en">
+<h2>Coffee?</h2>
+<div class="body">
+<p>Every Thursday at 2 pm I keep 45 minutes free for an open conversation about communities, platforms and media at Café Exchange in Vienna’s Postsparkasse. Coffee is on me.</p>
+<p>Pick a free Thursday above and tell me in a few sentences what you’d like to talk about. You’ll get an instant confirmation that the slot is yours. I’ll review your request and only get in touch if it doesn’t work.</p>
+<p class="muted">I don’t discuss internal matters or individual cases of my employer.</p>
+</div>
+</section>
+</main>
+
+<script>
+document.getElementById('cal-load').addEventListener('click', function(){
+  var slot = document.getElementById('cal-slot');
+  var f = document.createElement('iframe');
+  f.src = 'https://cal.com/georgmahr/kaffee?embed=true&layout=month_view&theme=light';
+  f.title = 'Buchungskalender für einen Kaffee mit Georg Mahr';
+  f.className = 'cal-frame';
+  f.loading = 'eager';
+  slot.insertBefore(f, slot.firstChild);
+  this.parentNode.remove();
+  f.focus();
+});
+</script>
+<footer class="site-footer" id="kontakt">
+<div class="links"><a href="/vorschau/">Zurück zur Startseite</a></div>
+<a class="legal-link" href="/vorschau/impressum/">Impressum &amp; Datenschutz</a>
+</footer>
+</div>
+<script>
+document.querySelectorAll('a[data-mail]').forEach(function(a){
+  var m = a.getAttribute('data-mail').split('').reverse().join('');
+  a.href = 'mailto:' + m;
+  if (a.hasAttribute('data-show')) a.textContent = m;
+});
+</script>
+</body>
+</html>
